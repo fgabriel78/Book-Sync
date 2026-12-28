@@ -11,6 +11,9 @@ export default defineConfig({
   },
   server: {
     port: 5173,
+    watch: {
+      ignored: ['**/data/**', '**/dist-server/**'],
+    },
     proxy: {
       '/api': {
         target: 'http://localhost:3456',
